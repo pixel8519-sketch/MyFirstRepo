@@ -1,1 +1,1 @@
-// hello this is just some text
+console.log("GitHub version");
