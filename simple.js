@@ -1,1 +1,1 @@
-console.log("VS Code version");
+console.log("GitHub version");
